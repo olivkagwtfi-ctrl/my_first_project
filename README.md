@@ -1,1 +1,1 @@
-# my_firts_project
+# my_first_project
